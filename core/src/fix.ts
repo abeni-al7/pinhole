@@ -13,6 +13,8 @@ export interface FixSummary {
   scoped: number
   /** uses: lines marked for a SHA pin. */
   pins: number
+  /** Actions on scoped jobs whose needs Pinhole does not know: the token may be too small for them. */
+  check: string[]
   text: string
 }
 
@@ -69,6 +71,7 @@ export function fixWorkflows(parsed: Parsed): FixSummary {
   let moved = 0
   let scoped = 0
   let pins = 0
+  const check: string[] = []
   const texts: string[] = []
   parsed.docs.forEach((doc: Document, di) => {
     const root = doc.contents
@@ -100,7 +103,8 @@ export function fixWorkflows(parsed: Parsed): FixSummary {
       if (!job) continue
       const jobPerm = getPair(jm, 'permissions')
       if (!job.uses && (!jobPerm || (isScalar(jobPerm.value) && jobPerm.value.value === 'write-all'))) {
-        const { needs } = neededPermissions(job)
+        const { needs, unknown } = neededPermissions(job)
+        for (const s of unknown) if (s.uses && !check.includes(s.uses)) check.push(s.uses)
         const beyond = Object.entries(needs).filter(([k, v]) => !(k === 'contents' && v === 'read'))
         if (beyond.length || (jobPerm && isScalar(jobPerm.value))) {
           const block = doc.createNode(Object.keys(needs).length ? needs : { contents: 'read' })
@@ -147,5 +151,5 @@ export function fixWorkflows(parsed: Parsed): FixSummary {
     }
     texts.push(doc.toString({ lineWidth: 0, flowCollectionPadding: false }).replace(/^---\n/, '').replace(/\n$/, ''))
   })
-  return { moved, scoped, pins, text: texts.join('\n---\n') + '\n' }
+  return { moved, scoped, pins, check, text: texts.join('\n---\n') + '\n' }
 }
