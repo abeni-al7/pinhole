@@ -100,3 +100,19 @@ describe('share', () => {
     expect(await fromFragment('#w=notbase64!')).toBeNull()
   })
 })
+
+describe('broken input', () => {
+  it('reports YAML errors and passes the broken file through the rewrite unchanged', () => {
+    const text = 'on: push\njobs:\n  a:\n    runs-on: [ubuntu\n    steps: -'
+    const r = analyze(text)
+    expect(r.parsed.problems.length).toBeGreaterThan(0)
+    expect(r.fix.text.trim()).toBe(text.trim())
+  })
+
+  it('still rewrites the good file when another one is broken', () => {
+    const good = EXAMPLES[0]!.text
+    const r = analyze(`${good}---\non: [push\n`)
+    expect(r.fix.moved).toBe(2)
+    expect(r.fix.text.endsWith('on: [push\n')).toBe(true)
+  })
+})

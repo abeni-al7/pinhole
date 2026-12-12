@@ -59,6 +59,8 @@ export interface Parsed {
   problems: Problem[]
   /** The parsed documents, kept for the rewrite. */
   docs: Document[]
+  /** The text as pasted, so a document that cannot be rewritten is passed through unchanged. */
+  source: string
   lines: LineCounter
 }
 
@@ -173,5 +175,5 @@ export function parseWorkflows(text: string): Parsed {
     }
     workflows.push(wf)
   })
-  return { workflows, problems, docs: list, lines }
+  return { workflows, problems, docs: list, lines, source: text }
 }

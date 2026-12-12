@@ -56,6 +56,15 @@ export function moveExpressions(script: string, js: boolean, taken: Set<string>)
   return { text: out + script.slice(last), env }
 }
 
+/** A document's own text, without its `---` marker, for documents the rewrite leaves alone. */
+function sourceOf(parsed: Parsed, doc: Document): string {
+  // Ranges can stop short of a broken trailing token, so slice up to where the next document starts.
+  const i = parsed.docs.indexOf(doc)
+  const start = doc.range?.[0] ?? 0
+  const end = parsed.docs[i + 1]?.range?.[0] ?? parsed.source.length
+  return parsed.source.slice(start, end).replace(/^---[ \t]*\n/, '').replace(/\s+$/, '')
+}
+
 export function fixWorkflows(parsed: Parsed): FixSummary {
   let moved = 0
   let scoped = 0
@@ -65,7 +74,7 @@ export function fixWorkflows(parsed: Parsed): FixSummary {
     const root = doc.contents
     const wf = parsed.workflows.find((w) => w.doc === di)
     if (!isMap(root) || doc.errors.length || !wf) {
-      texts.push(String(doc).replace(/^---\n/, '').replace(/\n$/, ''))
+      texts.push(sourceOf(parsed, doc))
       return
     }
     const jobsPair = getPair(root, 'jobs')
@@ -81,7 +90,7 @@ export function fixWorkflows(parsed: Parsed): FixSummary {
       }
     }
     if (!isMap(jobs)) {
-      texts.push(String(doc).replace(/^---\n/, '').replace(/\n$/, ''))
+      texts.push(sourceOf(parsed, doc))
       return
     }
     for (const jp of jobs.items) {

@@ -1,0 +1,40 @@
+:root {
+  /* Corridor wall and chart stock. */
+  --ground: #e5ebe8;
+  --sheet: #fbfcfb;
+  --sheet-2: #eff3f1;
+  --rule: #c3ccc8;
+  --rule-2: #dce3e0;
+
+  --ink: #16201e;
+  --ink-2: #44514d;
+  --ink-3: #5f6c68;
+
+  /* Scrubs. */
+  --teal: #0f3b38;
+  --teal-2: #1c514c;
+  --teal-tint: #d5e6e3;
+  --on-teal: #eef6f4;
+  --on-teal-2: #b9d3ce;
+
+  /* Isolation-sign yellow: stranger-written text and the rooms anyone may enter. */
+  --yellow: #f1c21b;
+  /* Danger red: critical findings only. */
+  --red: #b42318;
+  --red-ink: #9a1c13;
+  /* Sterile blue: the fix only. */
+  --blue: #1c5aa6;
+  --blue-tint: #e3ecf8;
+
+  --sans: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --mono: 'Red Hat Mono', ui-monospace, monospace;
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
