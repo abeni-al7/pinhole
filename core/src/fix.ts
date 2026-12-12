@@ -15,6 +15,8 @@ export interface FixSummary {
   pins: number
   /** Actions on scoped jobs whose needs Pinhole does not know: the token may be too small for them. */
   check: string[]
+  /** `write-all` tokens replaced, at file or job level. */
+  writeAll: number
   text: string
 }
 
@@ -72,6 +74,7 @@ export function fixWorkflows(parsed: Parsed): FixSummary {
   let scoped = 0
   let pins = 0
   const check: string[] = []
+  let writeAll = 0
   const texts: string[] = []
   parsed.docs.forEach((doc: Document, di) => {
     const root = doc.contents
@@ -84,6 +87,7 @@ export function fixWorkflows(parsed: Parsed): FixSummary {
     const jobs = jobsPair?.value
     // A read-only default for the whole file; jobs that need more get their own block.
     const permPair = getPair(root, 'permissions')
+    if (permPair && isScalar(permPair.value) && permPair.value.value === 'write-all') writeAll++
     if (!permPair || (isScalar(permPair.value) && permPair.value.value === 'write-all')) {
       const block = doc.createNode({ contents: 'read' })
       if (permPair) permPair.value = block
@@ -103,6 +107,7 @@ export function fixWorkflows(parsed: Parsed): FixSummary {
       if (!job) continue
       const jobPerm = getPair(jm, 'permissions')
       if (!job.uses && (!jobPerm || (isScalar(jobPerm.value) && jobPerm.value.value === 'write-all'))) {
+        if (jobPerm) writeAll++
         const { needs, unknown } = neededPermissions(job)
         for (const s of unknown) if (s.uses && !check.includes(s.uses)) check.push(s.uses)
         const beyond = Object.entries(needs).filter(([k, v]) => !(k === 'contents' && v === 'read'))
@@ -151,5 +156,5 @@ export function fixWorkflows(parsed: Parsed): FixSummary {
     }
     texts.push(doc.toString({ lineWidth: 0, flowCollectionPadding: false }).replace(/^---\n/, '').replace(/\n$/, ''))
   })
-  return { moved, scoped, pins, check, text: texts.join('\n---\n') + '\n' }
+  return { moved, scoped, pins, check, writeAll, text: texts.join('\n---\n') + '\n' }
 }

@@ -31,11 +31,13 @@ export function Ward({ report, onJob }: { report: Report; onJob: (workflow: numb
                       <dl className="holds">
                         <div>
                           <dt>Token</dt>
-                          <dd className={tokenWrites(j.writes) ? 'is-strong' : ''}>{tokenText(j.writes)}</dd>
+                          <dd className={tokenWrites(j.writes) ? 'is-strong' : ''}>
+                            {Array.isArray(j.writes) && j.writes.length ? j.writes.map((w) => <span key={w}>writes {w}</span>) : tokenText(j.writes)}
+                          </dd>
                         </div>
                         <div>
                           <dt>Secrets</dt>
-                          <dd>{j.secrets.length ? j.secrets.join(', ') : 'none'}</dd>
+                          <dd>{j.secrets.length ? j.secrets.map((s) => <span key={s}>{s}</span>) : 'none'}</dd>
                         </div>
                         <div>
                           <dt>Routes in</dt>

@@ -4,12 +4,12 @@ import { Coded } from './Coded.tsx'
 
 export function VerdictBand({ report }: { report: Report }) {
   const v = VERDICT_TEXT[report.verdict]
-  const open = report.jobs.filter((j) => j.reach === 'anyone').length
+  const open = report.jobs.filter((j) => j.reach !== 'maintainers').length
   const into = routes(report).filter((r) => r.flow.sink !== 'with').length
   const writing = report.jobs.filter((j) => tokenWrites(j.writes)).length
   const unpinned = report.findings.filter((f) => f.kind === 'unpinned').length
   const facts: [string, number, boolean][] = [
-    ['Rooms anyone may enter', open, open > 0],
+    ['Rooms outsiders may enter', open, open > 0],
     ['Routes into scripts', into, into > 0],
     ['Tokens that can write', writing, false],
     ['Unpinned actions', unpinned, false],

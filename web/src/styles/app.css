@@ -408,38 +408,32 @@ a {
 
 .verdict-facts {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: center;
   margin: 0;
+  padding: var(--s-3) var(--s-5);
   border-left: 1px solid var(--rule);
 }
 
 .verdict-facts div {
-  display: grid;
-  align-content: center;
-  gap: var(--s-1);
-  padding: var(--s-3) var(--s-5);
-  border-bottom: 1px solid var(--rule);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-4);
+  padding: var(--s-2) 0;
+  border-bottom: 1px solid var(--rule-2);
 }
 
-.verdict-facts div:nth-child(odd) {
-  border-right: 1px solid var(--rule);
-}
-
-.verdict-facts div:nth-last-child(-n + 2) {
+.verdict-facts div:last-child {
   border-bottom: 0;
 }
 
 .verdict-facts dt {
   color: var(--ink-2);
-  font-size: 0.9375rem;
-  font-weight: 700;
 }
 
 .verdict-facts dd {
   margin: 0;
-  font-size: 1.5rem;
-  font-weight: 600;
-  line-height: 1.2;
+  font-weight: 700;
 }
 
 .verdict-facts dd.is-warn::before {
@@ -662,11 +656,27 @@ a {
 
 .rooms {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
   gap: var(--s-4);
   margin: 0;
-  padding: 0;
+  padding: 0 0 var(--s-4);
+  border-bottom: 2px solid var(--ink);
   list-style: none;
+}
+
+/* Every room opens onto the workflow's corridor, the rule under the row. */
+.rooms > li {
+  position: relative;
+}
+
+.rooms > li::after {
+  content: '';
+  position: absolute;
+  bottom: calc(-1 * var(--s-4));
+  left: var(--s-5);
+  width: 2px;
+  height: var(--s-4);
+  background: var(--ink);
 }
 
 .room {
@@ -699,6 +709,11 @@ a {
 
 .reach-anyone .door-sign {
   background: var(--yellow);
+}
+
+/* Fork pull requests get in too, with a read-only token: the sign keeps a yellow band. */
+.reach-fork-pr .door-sign {
+  border-left: 14px solid var(--yellow);
 }
 
 .door-sign-who {
@@ -736,8 +751,13 @@ a {
 
 .holds dd {
   margin: 0;
-  font-size: 0.9375rem;
-  overflow-wrap: anywhere;
+  font-family: var(--mono);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+.holds dd span {
+  display: block;
 }
 
 .holds dd.is-strong,
@@ -757,7 +777,8 @@ a {
   font-size: 0.9375rem;
 }
 
-/* Contamination routes, from the field it entered by to the line it touches. */
+/* Contamination routes, drawn: the field it entered by, the step it was carried into, the
+   airlock the fix puts in its way, and the line it touches. Contaminated legs are hazard tape. */
 .routes {
   margin: 0;
   padding: 0 var(--s-5) var(--s-4);
@@ -765,62 +786,75 @@ a {
 }
 
 .route {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) auto minmax(0, 1fr) auto minmax(0, 0.9fr);
+  display: flex;
   align-items: center;
-  gap: var(--s-2) var(--s-3);
-  padding: var(--s-3) 0;
+  padding: var(--s-4) 0;
   border-bottom: 1px solid var(--rule-2);
 }
 
-.route > span {
+.node {
   display: grid;
+  flex: none;
   gap: 2px;
-  min-width: 0;
+  max-width: 240px;
+  padding: var(--s-2) var(--s-3);
+  border: 2px solid var(--ink);
+  background: var(--sheet);
 }
 
-.route .mono {
+.node .mono {
   font-size: 0.8125rem;
   overflow-wrap: anywhere;
 }
 
-.route-label {
+.node-label {
   color: var(--ink-2);
   font-size: 0.875rem;
 }
 
-.tag-in {
-  justify-self: start;
-  padding: 2px 8px;
-  border: 2px solid var(--ink);
+.node-in {
   background: var(--yellow);
+}
+
+.node-in .node-label {
   color: var(--ink);
 }
 
-.route-arrow {
-  color: var(--ink-2);
-  font-size: 1.125rem;
-}
-
-.route-to.is-critical .mono {
-  color: var(--red-ink);
-  font-weight: 700;
-}
-
-.route-to.is-critical .route-label {
-  color: var(--red-ink);
-  font-weight: 700;
-}
-
-.airlock {
-  grid-column: 1 / -1;
-  display: block !important;
+.node-airlock {
+  border-color: var(--blue);
   color: var(--blue);
-  font-size: 0.9375rem;
 }
 
-.airlock .mono {
+.node-airlock .node-label {
+  color: var(--blue);
+}
+
+.node-airlock .mono {
   font-weight: 700;
+}
+
+.node-to.is-critical {
+  border-color: var(--red);
+}
+
+.node-to.is-critical .mono,
+.node-to.is-critical .node-label {
+  color: var(--red-ink);
+  font-weight: 700;
+}
+
+.leg {
+  flex: 1 1 24px;
+  min-width: 24px;
+  height: 8px;
+  border-block: 2px solid var(--ink);
+  background: var(--yellow);
+}
+
+.leg-clean {
+  height: 2px;
+  border: 0;
+  background: var(--ink);
 }
 
 /* The fixed workflow: the original, with the changed lines in sterile blue. */
@@ -964,11 +998,27 @@ a {
   }
 
   .route {
-    grid-template-columns: minmax(0, 1fr);
+    flex-direction: column;
+    align-items: flex-start;
   }
 
-  .route-arrow {
-    display: none;
+  .node {
+    max-width: 100%;
+  }
+
+  .leg {
+    flex: none;
+    width: 8px;
+    min-width: 0;
+    height: 18px;
+    margin-left: var(--s-5);
+    border-block: 0;
+    border-inline: 2px solid var(--ink);
+  }
+
+  .leg-clean {
+    width: 2px;
+    border: 0;
   }
 
   .code-scroll {
