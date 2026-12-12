@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T18:23:48+00:00",
+  "title": "Design System: Pinhole",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Corridor Wall",
+        "canonical": "#e5ebe8",
+        "oklch": "oklch(93.5% 0.008 165)",
+        "tonalRamp": [
+          "#080c0a",
+          "#212523",
+          "#3c413f",
+          "#5a5f5c",
+          "#797f7c",
+          "#9aa09d",
+          "#bdc2c0",
+          "#eaf0ed"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Chart Stock",
+        "canonical": "#fbfcfb",
+        "oklch": "oklch(99.0% 0.002 146)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#232423",
+          "#3f403f",
+          "#5d5e5d",
+          "#7d7d7d",
+          "#9e9f9e",
+          "#c0c1c0",
+          "#eeefee"
+        ]
+      },
+      "sheet-2": {
+        "role": "neutral",
+        "displayName": "Chart Stock, Shaded",
+        "canonical": "#eff3f1",
+        "oklch": "oklch(96.1% 0.005 165)",
+        "tonalRamp": [
+          "#090c0b",
+          "#222523",
+          "#3d413f",
+          "#5b5e5d",
+          "#7b7e7c",
+          "#9c9f9d",
+          "#bec2c0",
+          "#ebefed"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Chart Rule",
+        "canonical": "#c3ccc8",
+        "oklch": "oklch(83.7% 0.011 168)",
+        "tonalRamp": [
+          "#070d0a",
+          "#1f2623",
+          "#3a423e",
+          "#58605c",
+          "#777f7c",
+          "#98a19d",
+          "#bac3bf",
+          "#e8f1ed"
+        ]
+      },
+      "rule-2": {
+        "role": "neutral",
+        "displayName": "Faint Rule",
+        "canonical": "#dce3e0",
+        "oklch": "oklch(91.0% 0.009 169)",
+        "tonalRamp": [
+          "#080c0a",
+          "#202523",
+          "#3c413f",
+          "#595f5d",
+          "#797f7c",
+          "#9aa09d",
+          "#bcc3c0",
+          "#e9f0ed"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#16201e",
+        "oklch": "oklch(23.3% 0.015 181)",
+        "tonalRamp": [
+          "#060d0b",
+          "#1e2624",
+          "#394240",
+          "#57605e",
+          "#76807e",
+          "#97a19f",
+          "#b9c4c1",
+          "#e6f1ef"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink, Second",
+        "canonical": "#44514d",
+        "oklch": "oklch(42.2% 0.018 175)",
+        "tonalRamp": [
+          "#060d0b",
+          "#1e2624",
+          "#39423f",
+          "#57605d",
+          "#76807d",
+          "#97a19e",
+          "#b9c4c0",
+          "#e7f1ee"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink, Third",
+        "canonical": "#5f6c68",
+        "oklch": "oklch(51.9% 0.017 175)",
+        "tonalRamp": [
+          "#060d0b",
+          "#1e2624",
+          "#39423f",
+          "#57605d",
+          "#76807d",
+          "#97a19e",
+          "#b9c4c0",
+          "#e7f1ee"
+        ]
+      },
+      "teal": {
+        "role": "primary",
+        "displayName": "Scrub Teal",
+        "canonical": "#0f3b38",
+        "oklch": "oklch(32.2% 0.047 189)",
+        "tonalRamp": [
+          "#040d0c",
+          "#142826",
+          "#294643",
+          "#416662",
+          "#5e8682",
+          "#85a6a3",
+          "#adc7c4",
+          "#e3f2f1"
+        ]
+      },
+      "teal-2": {
+        "role": "primary",
+        "displayName": "Scrub Teal, Lit",
+        "canonical": "#1c514c",
+        "oklch": "oklch(39.8% 0.056 187)",
+        "tonalRamp": [
+          "#030e0c",
+          "#112926",
+          "#244743",
+          "#3a6762",
+          "#588882",
+          "#80a8a3",
+          "#a9c8c4",
+          "#e1f3f0"
+        ]
+      },
+      "teal-tint": {
+        "role": "primary",
+        "displayName": "Scrub Tint",
+        "canonical": "#d5e6e3",
+        "oklch": "oklch(91.1% 0.019 184)",
+        "tonalRamp": [
+          "#060d0c",
+          "#1e2625",
+          "#394240",
+          "#56605e",
+          "#76807e",
+          "#97a19f",
+          "#b9c4c2",
+          "#e6f1ef"
+        ]
+      },
+      "on-teal": {
+        "role": "primary",
+        "displayName": "Band Lettering",
+        "canonical": "#eef6f4",
+        "oklch": "oklch(96.7% 0.009 180)",
+        "tonalRamp": [
+          "#070c0b",
+          "#202524",
+          "#3b4140",
+          "#595f5e",
+          "#787f7d",
+          "#99a09e",
+          "#bbc3c1",
+          "#e9f0ee"
+        ]
+      },
+      "on-teal-2": {
+        "role": "primary",
+        "displayName": "Band Lettering, Dim",
+        "canonical": "#b9d3ce",
+        "oklch": "oklch(84.6% 0.029 183)",
+        "tonalRamp": [
+          "#070d0b",
+          "#1c2725",
+          "#344441",
+          "#4e635f",
+          "#6c837f",
+          "#90a39f",
+          "#b5c5c2",
+          "#e8f1ef"
+        ]
+      },
+      "yellow": {
+        "role": "secondary",
+        "displayName": "Isolation Yellow",
+        "canonical": "#f1c21b",
+        "oklch": "oklch(83.2% 0.166 90)",
+        "tonalRamp": [
+          "#140900",
+          "#352000",
+          "#583a00",
+          "#7d5600",
+          "#a17600",
+          "#bd9a2d",
+          "#d9bf74",
+          "#fdeec2"
+        ]
+      },
+      "red": {
+        "role": "tertiary",
+        "displayName": "Danger Red",
+        "canonical": "#b42318",
+        "oklch": "oklch(50.0% 0.182 30)",
+        "tonalRamp": [
+          "#200000",
+          "#490402",
+          "#76150d",
+          "#a6291e",
+          "#cf4a3b",
+          "#e97969",
+          "#ffa698",
+          "#ffdfd6"
+        ]
+      },
+      "red-ink": {
+        "role": "tertiary",
+        "displayName": "Danger Red Ink",
+        "canonical": "#9a1c13",
+        "oklch": "oklch(44.6% 0.163 29)",
+        "tonalRamp": [
+          "#1e0100",
+          "#460b07",
+          "#711e16",
+          "#9f3328",
+          "#c85244",
+          "#e27e70",
+          "#faa99c",
+          "#ffe1d8"
+        ]
+      },
+      "blue": {
+        "role": "tertiary",
+        "displayName": "Sterile Blue",
+        "canonical": "#1c5aa6",
+        "oklch": "oklch(47.1% 0.137 256)",
+        "tonalRamp": [
+          "#000b1f",
+          "#072347",
+          "#163f73",
+          "#285da1",
+          "#457ec8",
+          "#72a1e0",
+          "#9ec4f6",
+          "#daf1ff"
+        ]
+      },
+      "blue-tint": {
+        "role": "tertiary",
+        "displayName": "Sterile Tint",
+        "canonical": "#e3ecf8",
+        "oklch": "oklch(94.0% 0.019 256)",
+        "tonalRamp": [
+          "#080b10",
+          "#20242a",
+          "#3c4046",
+          "#595e64",
+          "#797e84",
+          "#9a9fa6",
+          "#bcc1c9",
+          "#e9eff7"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The verdict sentence only; danger-red ink when an outsider can run code with the token."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "Header wordmark; also the empty-state heading."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Panel titles on their shaded strip."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Workflow names in the ward; the door sign's who-may-enter line."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, tabular numerals."
+      },
+      "body-sm": {
+        "displayName": "Body Sm",
+        "purpose": "Hints, file facts, finding locations, room footers, the example story, footer."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Every button; tabs use 1rem."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Room field labels, route node labels, menu descriptions."
+      },
+      "tag": {
+        "displayName": "Tag",
+        "purpose": "Severity tags."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Inline code; verdict counts set bold."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Workflow textarea, room holdings, route node values, door-sign triggers, fixed-workflow source."
+      },
+      "line-number": {
+        "displayName": "Line Number",
+        "purpose": "Fixed-workflow line numbers."
+      }
+    },
+    "shadows": [
+      {
+        "name": "tab-selected-rule",
+        "value": "inset 0 3px 0 var(--ink)",
+        "purpose": "Top rule on the selected Share/Explain tab; a rule, not elevation. The system has no elevation shadows."
+      }
+    ],
+    "focus": {
+      "value": "outline: 2px solid var(--teal); outline-offset: 2px",
+      "purpose": "All focusable elements; band lettering on the teal band; inputs swap the ring for an ink border; menu items use a -2px offset."
+    },
+    "selection": {
+      "value": "background var(--teal-tint), color var(--ink)",
+      "purpose": "Text selection."
+    },
+    "hazardTape": {
+      "value": "8px tall, var(--yellow) between 2px var(--ink) rules; after the airlock a 2px var(--ink) line",
+      "purpose": "Route legs; on phones they turn vertical, 8px wide and 18px tall."
+    },
+    "wardRail": {
+      "value": "2px solid var(--ink) under each workflow row of rooms, with a 2px by 16px stub from each room 24px from its left edge",
+      "purpose": "Rooms of one workflow stand on one corridor."
+    },
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All state transitions."
+      },
+      {
+        "name": "state",
+        "value": "160ms",
+        "purpose": "Button and room background and border changes."
+      },
+      {
+        "name": "highlight",
+        "value": "300ms",
+        "purpose": "A finding lit from a citation."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition: none; scroll-behavior: auto",
+        "purpose": "prefers-reduced-motion removes every transition and smooth scroll."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "one-column",
+        "value": "1180px"
+      },
+      {
+        "name": "phone",
+        "value": "760px"
+      }
+    ],
+    "layout": {
+      "barHeight": "56px",
+      "maxWidth": "1600px",
+      "columns": "4fr 8fr",
+      "gutter": "24px",
+      "verdictColumns": "5fr 6fr",
+      "roomMinWidth": "320px",
+      "roomGap": "16px",
+      "holdsLabelColumn": "88px",
+      "routeNodeMaxWidth": "240px",
+      "codeMaxHeight": "640px",
+      "textareaHeight": "360px (260px at one column)",
+      "menuWidth": "min(380px, 90vw)",
+      "phoneGutter": "12px page, 16px panel"
+    }
+  },
+  "components": [
+    {
+      "name": "Bar Button",
+      "kind": "button",
+      "refersTo": "button-bar",
+      "description": "Header actions on the scrub-teal band: Examples, Share, Explain, each with a 16px stroke icon.",
+      "html": "<div class=\"ds-bar\"><button class=\"ds-btn ds-btn-bar\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 17H7A5 5 0 0 1 7 7h2\"/><path d=\"M15 7h2a5 5 0 1 1 0 10h-2\"/><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"/></svg> Share</button></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;color:inherit;font-family:var(--sans,'Atkinson Hyperlegible',system-ui,sans-serif);font-weight:700;font-size:0.9375rem;line-height:1;cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1));}.ds-btn:focus-visible{outline:2px solid var(--teal,#0f3b38);outline-offset:2px;}.ds-btn:disabled{opacity:.55;cursor:not-allowed;}.ds-bar{background:var(--teal,#0f3b38);padding:8px;}.ds-btn-bar{border-color:var(--on-teal-2,#b9d3ce);color:var(--on-teal,#eef6f4);}.ds-btn-bar:hover:not(:disabled){background:var(--teal-2,#1c514c);}.ds-btn-bar:focus-visible{outline-color:var(--on-teal,#eef6f4);}"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "The primary action in a panel: Copy fixed YAML, Make a link, Explain.",
+      "html": "<button class=\"ds-btn ds-btn-ink\">Copy fixed YAML</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;color:inherit;font-family:var(--sans,'Atkinson Hyperlegible',system-ui,sans-serif);font-weight:700;font-size:0.9375rem;line-height:1;cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1));}.ds-btn:focus-visible{outline:2px solid var(--teal,#0f3b38);outline-offset:2px;}.ds-btn:disabled{opacity:.55;cursor:not-allowed;}.ds-btn-ink{background:var(--ink,#16201e);color:var(--sheet,#fbfcfb);}.ds-btn-ink:hover:not(:disabled){background:var(--teal,#0f3b38);}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary action or toggle, e.g. Show the whole file.",
+      "html": "<button class=\"ds-btn ds-btn-quiet\" aria-pressed=\"false\">Show the whole file</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;color:inherit;font-family:var(--sans,'Atkinson Hyperlegible',system-ui,sans-serif);font-weight:700;font-size:0.9375rem;line-height:1;cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1));}.ds-btn:focus-visible{outline:2px solid var(--teal,#0f3b38);outline-offset:2px;}.ds-btn:disabled{opacity:.55;cursor:not-allowed;}.ds-btn-quiet{border-color:var(--ink-3,#5f6c68);color:var(--ink,#16201e);background:var(--sheet,#fbfcfb);}.ds-btn-quiet:hover:not(:disabled){background:var(--sheet-2,#eff3f1);}"
+    },
+    {
+      "name": "Workflow Textarea",
+      "kind": "input",
+      "refersTo": "input-code",
+      "description": "The YAML box: data type, third-ink border that turns ink on focus.",
+      "html": "<textarea class=\"ds-code\" rows=\"5\">on:\n  issues:\n    types: [opened]\njobs:\n  label:</textarea>",
+      "css": ".ds-code{width:100%;padding:12px;border:1px solid var(--ink-3,#5f6c68);border-radius:0;background:var(--sheet,#fbfcfb);color:var(--ink,#16201e);font-family:var(--mono,'Red Hat Mono',ui-monospace,monospace);font-size:0.8125rem;line-height:1.6;resize:vertical;}.ds-code:focus{border-color:var(--ink,#16201e);outline:none;}"
+    },
+    {
+      "name": "Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "White chart stock with a 1px rule and a shaded title strip carrying a count.",
+      "html": "<section class=\"ds-panel\"><h2 class=\"ds-panel-title\">Findings <span class=\"ds-count\">6</span></h2><p class=\"ds-panel-intro\">Worst first, each with its line and its fix.</p></section>",
+      "css": ".ds-panel{border:1px solid var(--rule,#c3ccc8);background:var(--sheet,#fbfcfb);color:var(--ink,#16201e);font-family:var(--sans,'Atkinson Hyperlegible',system-ui,sans-serif);}.ds-panel-title{margin:0;padding:12px 24px;border-bottom:1px solid var(--rule,#c3ccc8);background:var(--sheet-2,#eff3f1);font-size:1.1875rem;font-weight:700;line-height:1.3;}.ds-count{margin-left:4px;color:var(--ink-3,#5f6c68);font-weight:400;}.ds-panel-intro{margin:0;padding:16px 24px 12px;color:var(--ink-2,#44514d);}"
+    },
+    {
+      "name": "Tabs",
+      "kind": "nav",
+      "refersTo": "tab",
+      "description": "Share and Explain: full-width 44px tabs, the selected one white with a 3px inset ink top rule.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\" class=\"is-on\">Share</button><button role=\"tab\" aria-selected=\"false\">Explain</button></div>",
+      "css": ".ds-tabs{display:flex;border:1px solid var(--rule,#c3ccc8);}.ds-tabs button{flex:1;min-height:44px;border:0;border-radius:0;background:var(--sheet-2,#eff3f1);color:var(--ink-2,#44514d);font-family:var(--sans,'Atkinson Hyperlegible',system-ui,sans-serif);font-weight:700;font-size:1rem;cursor:pointer;}.ds-tabs button+button{border-left:1px solid var(--rule,#c3ccc8);}.ds-tabs button.is-on{background:var(--sheet,#fbfcfb);color:var(--ink,#16201e);box-shadow:inset 0 3px 0 var(--ink,#16201e);}.ds-tabs button:focus-visible{outline:2px solid var(--teal,#0f3b38);outline-offset:-2px;}"
+    },
+    {
+      "name": "Room (ward)",
+      "kind": "custom",
+      "refersTo": "room",
+      "description": "A job as a room: 2px ink frame, door sign across the top (yellow when anyone may enter), what it holds, worst severity.",
+      "html": "<button class=\"ds-room\"><span class=\"ds-door\"><span class=\"ds-door-who\">Anyone may enter</span><span class=\"ds-mono ds-door-how\">issues</span></span><span class=\"ds-room-name ds-mono\">label</span><dl class=\"ds-holds\"><div><dt>Token</dt><dd><b>repository default</b></dd></div><div><dt>Secrets</dt><dd>none</dd></div><div><dt>Routes in</dt><dd><b>2</b></dd></div></dl><span class=\"ds-room-foot\"><span class=\"ds-sev ds-sev-critical\">Critical</span> 6 findings</span></button>",
+      "css": ".ds-room{display:grid;gap:12px;width:320px;padding:0 0 12px;border:2px solid var(--ink,#16201e);border-radius:0;background:var(--sheet,#fbfcfb);color:var(--ink,#16201e);font-family:var(--sans,'Atkinson Hyperlegible',system-ui,sans-serif);font-size:1rem;text-align:left;cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1));}.ds-room:hover{background:var(--sheet-2,#eff3f1);}.ds-room:focus-visible{outline:2px solid var(--teal,#0f3b38);outline-offset:2px;}.ds-door{display:grid;gap:2px;padding:8px 12px;border-bottom:2px solid var(--ink,#16201e);background:var(--yellow,#f1c21b);}.ds-door-who{font-size:1.0625rem;font-weight:700;}.ds-mono{font-family:var(--mono,'Red Hat Mono',ui-monospace,monospace);}.ds-door-how{font-size:0.8125rem;}.ds-room-name{padding:0 12px;font-weight:700;}.ds-holds{display:grid;gap:4px;margin:0;padding:0 12px;}.ds-holds div{display:grid;grid-template-columns:88px 1fr;gap:8px;}.ds-holds dt{color:var(--ink-2,#44514d);font-size:0.875rem;}.ds-holds dd{margin:0;font-family:var(--mono,'Red Hat Mono',ui-monospace,monospace);font-size:0.8125rem;line-height:1.6;}.ds-room-foot{display:flex;align-items:center;gap:8px;padding:8px 12px 0;border-top:1px solid var(--rule-2,#dce3e0);color:var(--ink-2,#44514d);font-size:0.9375rem;}.ds-sev{padding:1px 6px;border:1px solid;font-size:0.8125rem;font-weight:700;}.ds-sev-critical{border-color:var(--red,#b42318);background:var(--red,#b42318);color:var(--sheet,#fbfcfb);}"
+    },
+    {
+      "name": "Contamination Route",
+      "kind": "custom",
+      "refersTo": "route-node",
+      "description": "Entry field (yellow), step, airlock (sterile blue), the line it touches (red when critical), joined by hazard-tape legs.",
+      "html": "<div class=\"ds-route\"><span class=\"ds-node ds-node-in\"><span class=\"ds-lbl\">Enters by</span><span class=\"ds-m\">issue.title</span></span><span class=\"ds-leg\"></span><span class=\"ds-node\"><span class=\"ds-lbl\">Triage, job label</span><span class=\"ds-m\">Pick a label</span></span><span class=\"ds-leg\"></span><span class=\"ds-node ds-node-air\"><span class=\"ds-lbl\">Airlock in the fix</span><span class=\"ds-m\"><b>ISSUE_TITLE</b></span></span><span class=\"ds-leg ds-leg-clean\"></span><span class=\"ds-node ds-node-crit\"><span class=\"ds-lbl\">Critical, line 13</span><span class=\"ds-m\">run: script</span></span></div>",
+      "css": ".ds-route{display:flex;align-items:center;font-family:var(--sans,'Atkinson Hyperlegible',system-ui,sans-serif);color:var(--ink,#16201e);}.ds-node{display:grid;flex:none;gap:2px;padding:8px 12px;border:2px solid var(--ink,#16201e);background:var(--sheet,#fbfcfb);}.ds-lbl{color:var(--ink-2,#44514d);font-size:0.875rem;}.ds-m{font-family:var(--mono,'Red Hat Mono',ui-monospace,monospace);font-size:0.8125rem;}.ds-node-in{background:var(--yellow,#f1c21b);}.ds-node-in .ds-lbl{color:var(--ink,#16201e);}.ds-node-air{border-color:var(--blue,#1c5aa6);color:var(--blue,#1c5aa6);}.ds-node-air .ds-lbl{color:var(--blue,#1c5aa6);}.ds-node-crit{border-color:var(--red,#b42318);}.ds-node-crit .ds-lbl,.ds-node-crit .ds-m{color:var(--red-ink,#9a1c13);font-weight:700;}.ds-leg{flex:1 1 24px;min-width:24px;height:8px;border-block:2px solid var(--ink,#16201e);background:var(--yellow,#f1c21b);}.ds-leg-clean{height:2px;border:0;background:var(--ink,#16201e);}"
+    },
+    {
+      "name": "Severity Tag",
+      "kind": "chip",
+      "refersTo": "severity-critical",
+      "description": "Square tag: Critical filled red, High filled ink, Medium outlined, Low dashed.",
+      "html": "<span class=\"ds-sev ds-sev-critical\">Critical</span> <span class=\"ds-sev ds-sev-high\">High</span> <span class=\"ds-sev\">Medium</span> <span class=\"ds-sev ds-sev-low\">Low</span>",
+      "css": ".ds-sev{padding:1px 6px;border:1px solid var(--ink-2,#44514d);border-radius:0;font-family:var(--sans,'Atkinson Hyperlegible',system-ui,sans-serif);font-size:0.8125rem;font-weight:700;white-space:nowrap;color:var(--ink,#16201e);}.ds-sev-critical{border-color:var(--red,#b42318);background:var(--red,#b42318);color:var(--sheet,#fbfcfb);}.ds-sev-high{border-color:var(--ink,#16201e);background:var(--ink,#16201e);color:var(--sheet,#fbfcfb);}.ds-sev-low{border-style:dashed;}"
+    },
+    {
+      "name": "Changed Line",
+      "kind": "custom",
+      "refersTo": "changed-line",
+      "description": "The fixed workflow as a leaf over the original: changed lines in sterile tint with bold blue source.",
+      "html": "<table class=\"ds-code-lines\"><tr><td class=\"ds-ln\">17</td><td class=\"ds-chg\"></td><td class=\"ds-src\">run: |</td></tr><tr class=\"is-changed\"><td class=\"ds-ln\">18</td><td class=\"ds-chg\"><span class=\"ds-chg-word\">changed</span></td><td class=\"ds-src\">  title=\"${ISSUE_TITLE}\"</td></tr></table>",
+      "css": ".ds-code-lines{width:100%;border-collapse:collapse;border:1px solid var(--ink-3,#5f6c68);background:var(--sheet,#fbfcfb);}.ds-code-lines td{padding:0 8px;vertical-align:top;}.ds-ln{width:1%;font-family:var(--mono,'Red Hat Mono',ui-monospace,monospace);font-size:0.75rem;color:var(--ink-3,#5f6c68);text-align:right;}.ds-chg{width:1%;white-space:nowrap;}.ds-chg-word{font-family:var(--sans,'Atkinson Hyperlegible',system-ui,sans-serif);color:var(--blue,#1c5aa6);font-size:0.75rem;font-weight:700;}.ds-src{font-family:var(--mono,'Red Hat Mono',ui-monospace,monospace);font-size:0.8125rem;line-height:1.6;white-space:pre;color:var(--ink,#16201e);}.is-changed td{background:var(--blue-tint,#e3ecf8);}.is-changed .ds-src{color:var(--blue,#1c5aa6);font-weight:700;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Infection-Control Plan",
+    "overview": "Pinhole draws a repository's CI as a hospital ward. Every job is a room; the event that starts it decides who may walk in, and a door sign across the top of the room says so. Text a stranger wrote (an issue title, a branch name, a commit message) is contamination: harmless in the corridor, dangerous once carried into a room where a writable token or a secret is kept. The page is the ward's infection-control plan: rooms with their signs, contamination routes traced from where they entered to the script line they touch, and the fix drawn as the airlock that stops them.\n\nThe world is the corridor and its signage. The shell is a scrub-teal band with pale lettering, the work area is the pale green-grey of a hospital wall, and every panel is white chart stock with a 1px rule. Room cards and route nodes are square sign panels framed in 2px black, the way isolation signs are. Every word is set in Atkinson Hyperlegible, the face drawn for legibility on signage; everything copied from a workflow (YAML, expressions, job ids, scopes, step names, counts) is in Red Hat Mono. The interface is dense and operational, re-reading as the maintainer types; it carries no ornament beyond the signs and routes.\n\nColour is a hazard vocabulary with three owners. Isolation yellow, always with black type and a black frame, belongs to contamination: the field a stranger's text entered by, the legs of its route, and the door signs of rooms anyone may enter. Danger red belongs to critical findings. Sterile blue belongs to the fix: the airlock node and the changed lines of the fixed workflow. Everything else is ink on chart paper. The world refuses the category default for security tools: a dark scanner dashboard with shield icons and red/amber/green severity pills.",
+    "keyCharacteristics": [
+      "Scrub-teal header band; corridor green-grey ground; white chart-stock panels with 1px rules; no radius anywhere.",
+      "Signs framed in 2px ink: room cards, door signs, route nodes, the ward's corridor rail.",
+      "Three owned hazard colours (yellow, red, blue), each with one meaning and always paired with words.",
+      "Two fonts with fixed roles: Atkinson Hyperlegible for every word, Red Hat Mono for everything from the workflow.",
+      "Rank carried by weight, reversal and rule, not size: counts and codes stay on small fixed steps.",
+      "No shadows, no gradients, no green."
+    ],
+    "rules": [
+      {
+        "name": "The Three Owners Rule",
+        "body": "Yellow means a stranger's text or a room a stranger may enter; red means critical; blue means the fix. None of the three appears as decoration, and none tells a state alone: every sign, node and tag carries its words.",
+        "section": "colors"
+      },
+      {
+        "name": "The Black Frame Rule",
+        "body": "Yellow never sits on chart stock without black: either black type on a yellow fill or a 2px ink frame around it. Yellow on white alone is 1.6:1 and does not hold an edge.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Green Rule",
+        "body": "Safe is drawn in ink. \"Staff only\" rooms have white door signs and a clean route leg is a plain ink line; nothing is green.",
+        "section": "colors"
+      },
+      {
+        "name": "The Quoted From The File Rule",
+        "body": "Anything copied from a workflow (key, expression, job id, scope, secret name, trigger, line number, count) is Red Hat Mono; every sentence Pinhole writes is Atkinson Hyperlegible.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Size For Counts Rule",
+        "body": "Counts and codes sit on the fixed mono steps (0.75, 0.8125, 0.875rem); rank is carried by weight, reversal (a filled tag) and rule, never by a big number. Only the verdict sentence scales with clamp().",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Sign Rule",
+        "body": "Nothing floats. A surface is promoted by a heavier frame (1px rule to 2px ink) or a shaded strip, never by shadow or gradient. The Examples menu is a white sheet with a 1px ink border and no shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep yellow for stranger text and rooms strangers may enter, red for critical, blue for the fix, and ink for everything else.",
+      "**Do** put black type on yellow or a 2px ink frame around it, every time.",
+      "**Do** frame signs (rooms, door signs, route nodes) in 2px ink and everything else in 1px rules.",
+      "**Do** set every value copied from a workflow in Red Hat Mono at its fixed steps, and every sentence in Atkinson Hyperlegible.",
+      "**Do** carry rank with weight, a filled tag or a heavier rule before reaching for size or colour.",
+      "**Do** say every state in words: who may enter, the severity word, \"Airlock in the fix\", \"changed\".",
+      "**Do** order a single column with the workflow box first, then the reading, then summary and tabs."
+    ],
+    "donts": [
+      "**Don't** add a dark scanner shell, shield icons, a success green or red/amber/green severity pills.",
+      "**Don't** add shadows, gradients or rounded corners to panels, signs, buttons, tags or inputs.",
+      "**Don't** use red for form errors or the problems list; errors are ink in a bordered box.",
+      "**Don't** use yellow or blue as accents, highlights or brand colour.",
+      "**Don't** scale the mono face fluidly or set either face at weights the build does not load (400 and 700 only)."
+    ]
+  }
+}
